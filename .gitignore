@@ -1,0 +1,9 @@
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
